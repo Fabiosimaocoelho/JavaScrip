@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font: normal 22pt Cambria;
+        }
+        input, button {
+            font: normal 22pt Cambria;
+            width: 100px;
+        }
+        #resposta {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Multiplicando Valores</h1>
+    <input type="number" id="numero01">
+    <input type="number" id="numero02">
+    <button id= "multiplicar">Multiplicar</button>
+    <div id="resposta">Resultado</div>
+
+    <script>
+        let n1 = document.querySelector("#numero01")
+        let n2 = document.querySelector("#numero02")
+        let botaomultiplicar = document.querySelector("#multiplicar")
+        let resposta = document.querySelector("#resposta")
+
+        function multiplicar() {
+            let n1convertido = Number(n1.value)
+            let n2convertido = Number(n2.value)
+
+            let multiplicacao = n1convertido * n2convertido
+            resposta.innerText = multiplicacao
+        }
+
+        botaomultiplicar.addEventListener("click", multiplicar)
+
+    </script>
+    
+</body>
+</html>

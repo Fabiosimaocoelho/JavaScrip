@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos</title>
+    <style>
+        #area {
+            background-color: #2a8b2a;
+            color: #fff;
+            width: 300px;
+            height: 200px;
+            line-height: 200px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- <div onmouseenter="entrou()" onmouseout="sair()" onclick="clicar()" id="area">Em que posso lhe ajudar...</div> -->
+     <div id="area">Interaja...</div>
+
+   
+
+
+    <script>
+        let area = document.querySelector("#area")
+
+        // ADICIONANDO EVENTO PELO JAVASCRIPT
+        area.addEventListener("click", clicar )
+        area.addEventListener("mouseenter", entrou )
+        area.addEventListener("mouseout", sair)
+        
+        function clicar() {
+            area.innerText = "Voce clicou no lugar errado"
+            area.style.background = 'Red' 
+             
+        }
+
+        function entrou() {
+            area.innerText = "Voce usou mouse enter"
+            area.style.background = 'Light blue' 
+        }
+
+        function sair() {
+            area.innerText = "Voce usou mouse para sair"
+            area.style.background = 'Coral' 
+        }
+
+        // function mover() {
+        //     area.innerText = "Voce quer mover"
+        //     area.style.background = 'Blue' 
+        // }
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font: normal 18pt Arial;
+        }
+        input, button {
+            font: normal 18pt Arial;
+            width: 100px;
+        }
+        #resposta {
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Somando Valores</h1>
+    <input type="number" id="numero1">
+    <input type="number" id="numero2">
+    <button id="soma">Somar</button>
+    <div id="resposta">Resultado</div>
+
+    <h1>Multiplicando Valores</h1>
+    <input type="number" id="numero1">
+    <input type="number" id="numero2">
+    <button id= "multiplicar">Multiplicar</button>
+    <div id="resposta">Resultado</div>
+
+    <script>
+        let n1 = document.querySelector("#numero1")
+        let n2 = document.querySelector("#numero2")
+        let botaosoma = document.querySelector("#soma")
+        let soma = document.querySelector("#resposta")
+
+        function soma() {
+            let n1Convertido = Number(n1.value)
+            let n2Convertido = Number(n2.value)
+
+            let somatorio = n1Convertido + n2Convertido
+            resposta.innerText = somatorio
+        }
+
+        let n3 = document.querySelector("#numero3")
+        let n4 = document.querySelector("#numero4")
+        let botaomultiplicar = document.querySelector("#multiplicar")
+        let multiplica = document.querySelector("#resposta")
+
+        function multiplicar() {
+            let n3convertido = Number(n3.value)
+            let n4convertido = Number(n4.value)
+
+            let multiplicacao = n3convertido * n4convertido
+            resposta.innerText = multiplicacao
+        }
+
+        botaosoma.addEventListener("click", soma)
+        botaomultiplicar.addEventListener("click", multiplicar)
+
+    </script>
+    
+</body>
+</html>
