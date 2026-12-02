@@ -12,7 +12,9 @@ function analisarNumeros() {
     let listaPares = ""
     let listaImpares = ""
 
-    for(let i = 0; i < numeros.length; i++)
+    for(let i = 0; i < numeros.length; i++) {
         let valor = Number(numeros[i].value)
+
+    }       
 
 }
