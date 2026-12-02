@@ -14,6 +14,7 @@ function analisarNumeros() {
 
     for(let i = 0; i < numeros.length; i++) {
         let valor = Number(numeros[i].value)
+        console.log("total")
 
     }       
 
